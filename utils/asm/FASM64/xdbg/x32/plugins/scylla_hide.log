@@ -1,0 +1,25 @@
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserBlockInput = 0x76B14C30
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserQueryWindow = 0x76B11230
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserGetForegroundWindow = 0x76B114C0
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserBuildHwndList = 0x76B112F0
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserFindWindowEx = 0x76B117C0
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserGetClassName = 0x76B11890
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserInternalGetWindowText = 0x76B11720
+2026.01.20 15:49:11 INFO: Loaded VA for NtUserGetThreadState = 0x76B11150
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> _NtSetInformationThread 77B58FE0 _NtQuerySystemInformation 77B59290 _NtQueryInformationProcess 77B590A0 _NtSetInformationProcess 77B590F0 _NtQueryObject 77B59010
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> _NtYieldExecution 77B59390 _NtGetContextThread 77B59EE0 _NtSetContextThread 77B5A8D0 _KiUserExceptionDispatcher 77B5B560 _NtContinue 77B59360
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> _NtClose 77B59000 _NtDuplicateObject 77B592F0 _NtSetDebugFilterState 77B5A8E0 _NtCreateThread 77B59410 _NtCreateThreadEx 77B59BC0 _NtQuerySystemTime 77B594D0 _NtQueryPerformanceCounter 77B59240 _NtResumeThread 77B59450
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> _NtOpenFile 77B59260 _NtCreateSection 77B593D0 _NtMapViewOfSection 77B591B0
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtSetInformationThread
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtQueryInformationProcess
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtQueryObject
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtClose
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtDuplicateObject
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtOpenFile
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtCreateSection
+2026.01.20 15:49:11 DEBUG: ApplyNtdllHook -> Hooking NtMapViewOfSection
+2026.01.20 15:49:11 DEBUG: ApplyKernel32Hook -> Using Kernelbase 77670000 instead of kernel32 76380000
+2026.01.20 15:49:11 DEBUG: ApplyKernel32Hook -> _GetTickCount 777C47C0 _GetTickCount64 777C5E90 _GetLocalTime 777C46B0 _GetSystemTime 777C61F0 _OutputDebugStringA 778AEC10
+2026.01.20 15:49:11 DEBUG: ApplyUserHook -> HookedNtUserBlockInput 007C1D55 HookedNtUserFindWindowEx 007C1DAD HookedNtUserBuildHwndList 007C1E88 HookedNtUserBuildHwndList_Eight 007C1ECB HookedNtUserQueryWindow 007C1F11 HookedNtUserGetForegroundWindow 007C1F5A
+2026.01.20 15:49:11 DEBUG: ApplyUserHook -> _NtUserBlockInput 76B14C30 _NtUserFindWindowEx 76B117C0 _NtUserBuildHwndList 76B112F0 _NtUserQueryWindow 76B11230 _NtUserGetForegroundWindow 76B114C0
+2026.01.20 15:49:11 INFO: Hook injection successful, image base 007C0000

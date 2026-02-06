@@ -1,0 +1,14 @@
+LIBRARY http_sockets
+EXPORTS SendPacket
+EXPORTS base64_encode
+EXPORTS base64_decode
+EXPORTS SocketInit
+EXPORTS SocketCleanup
+EXPORTS urlencode
+EXPORTS urlencodeW
+EXPORTS GetHttpHeader
+EXPORTS GetHttpBody
+EXPORTS GetHttpBodyEx
+EXPORTS GetCookies
+EXPORTS GetHTTPAnswer
+EXPORTS MD5

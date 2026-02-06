@@ -1,0 +1,115 @@
+[Project]
+Assembler=masm
+Type=Win32 App
+Description=Small
+Backup=$P\Bak\
+Group=1
+GroupExpand=1
+[Files]
+1=Small.Asm
+2=Small.Inc
+3=Small.Rc
+4=Small.Txt
+[MakeFiles]
+0=Small.rap
+1=Small.rc
+2=Small.asm
+3=Small.obj
+4=Small.res
+5=Small.exe
+6=Small.def
+7=Small.dll
+8=Small.txt
+9=Small.lib
+10=Small.mak
+11=Small.hla
+12=Small.com
+13=Small.ocx
+14=Small.idl
+15=Small.tlb
+16=Small.sys
+[MakeDef]
+Menu=0,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+1=4,O,$B\RC.EXE /v,1
+2=3,O,$B\ML.EXE /c /coff /Cp /nologo /I"$I",2
+3=5,O,$B\LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+4=0,0,,5
+5=rsrc.obj,O,$B\CVTRES.EXE,rsrc.res
+6=*.obj,O,$B\ML.EXE /c /coff /Cp /nologo /I"$I",*.asm
+7=0,0,"$E\x32dbg",5
+11=4,O,$B\RC.EXE /v,1
+12=3,O,$B\ML.EXE /c /coff /Cp /Zi /Zd /nologo /I"$I",2
+13=5,O,$B\LINK.EXE /SUBSYSTEM:WINDOWS /DEBUG /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+14=0,0,,5
+15=rsrc.obj,O,$B\CVTRES.EXE,rsrc.res
+16=*.obj,O,$B\ML.EXE /c /coff /Cp /Zi /Zd /nologo /I"$I",*.asm
+17=0,0,"$E\x32dbg",5
+[Resource]
+[StringTable]
+[Accel]
+[VerInf]
+[Group]
+Group=Added files,Assembly,Resources,Misc,Modules
+1=2
+2=2
+3=4
+4=1
+[VersionControl]
+Settings=1246
+Milestones=129
+MilestoneEvery=10
+MilestoneEveryCurrent=0
+MilestoneOnBuild=0.0.0.0
+MilestoneOnTime=2
+MilestoneOnDate=0
+MilestoneOnDateWhen=1
+MilestoneOnDateStatus=0
+MilestoneOnDateDate=27
+MilestoneOnDateTimeYear=2025
+MilestoneOnDateTimeMonth=12
+MilestoneOnDateTimeDate=26
+MilestoneOnDateTimeHour=22
+MilestoneOnDateTimeMin=9
+MilestoneOnDateTimeSec=55
+MilestoneOnDateTimeStatus=0
+BackupLocation=C:\Users\Akira\Desktop\FASM64\RadAsm2\Masm\Projects\VCBackups\
+CompressionLevel=0
+DefaultComment=Project $N, $Z, Backup Created On $D At $T.
+ExcludeExt1=\
+ExcludeExt2=\
+ExcludeExt3=\
+ExcludeExt4=\
+FileVerLength=4
+FileVer2Range=0
+FileVer3Range=0
+FileVer4Range=0
+ProductVerLength=4
+ProductVer2Range=0
+ProductVer3Range=0
+ProductVer4Range=0
+[Colref]
+0=00FFFFFF
+1=00FFFFFF
+2=00FFFFFF
+3=00FFFFFF
+4=00FFFFFF
+5=00FFFFFF
+6=00FFFFFF
+7=00FFFFFF
+[Size]
+1=0,0,0,0,191
+2=0,0,0,0,0
+4=0,0,0,0,0
+[BookMark]
+0=
+1=
+2=
+3=
+4=
+5=
+6=
+7=
+8=
+9=
+[BreakPoint]
+0=

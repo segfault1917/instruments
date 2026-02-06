@@ -1,0 +1,525 @@
+[WindowScannerForm]
+WindowText=Window text
+WindowClass=Window class
+WindowCoords=Window co-ordinates
+WindowSize=Window size
+RelativeCoords=Relative
+ClientArea=Client area
+WndHandle=Window handle
+Menu=Menu
+PID=Process ID
+TID=Thread ID
+Message=Message
+RefreshInfo=Refresh window information
+Options=Program options
+About=About this program
+StayOnTop=Stay on top
+MinToTray=Minimize to system tray
+ChangeText=Change window text
+ChangeSize=Change window size or placement
+FlashWindow=Flash window
+AddInfo=Additional information about window
+GotoParent=Go to parent window
+GotoChild=Go to child window
+GotoOwner=Go to owner window
+GotoNext=Go to next window
+GotoPrev=Go to previous window
+WndInfo=Information about window
+WndTree=Window tree
+FindWnd=Find window by mask
+MenuBtn=Menu
+WndManage=Manage
+Messages=Messages
+Process=Process
+Minimize=Minimize window
+Restore=Restore window
+Maximize=Maximize window
+Close=Close window
+Close2=Close via SystemCommand
+WndVisible=Window visible
+WndEnabled=Window enabled
+WndTopmost=Window is topmost
+ChangeProcPrior=Change process priority
+TerminateProcess=Terminate process
+ChangeThreadPrior=Change thread priority
+TerminateThread=Terminate thread
+FreezeThread=Suspend thread
+Unfreeze thread=Resume thread
+SendMessage=Send message to window
+PowerSender=PowerSender (advanced message sending tool)
+RealTimeProc=Real time
+HighProc=High
+AboveNormalProc=Above normal
+NormalProc=Normal
+BelowNormalProc=Below normal
+IdleProc=Idle
+FreezeCounter=Freeze counter
+ShowFullMessagesList=Show all mesages
+FilterOnOff=Message filter on/off
+FilterSettings=Message filter settings
+CopyToClipboard=Copy to clipboard
+Tools=Tools
+Restore=Restore
+Exit=Exit
+MemoryEditor=Edit process' memory
+MsgHelp=Information about message (from Win32.hlp)
+__AsHex=...as hexadecimal
+__AsDec=...as decimal
+
+[MenuBrowserForm]
+Caption=Window menu
+Collapse=Collapse menu tree
+Expand=Expand menu tree
+ScanMenuTree=Rescan menu tree
+Clip=Clip to main window
+MenuID=Menu ID
+Manage=Manage
+EnableItem=Enable menu item
+GrayItem=Make item grayed (disabled and non-selectable)
+DisableItem=Disable menu item
+CheckItem=Make menu item checked
+UncheckItem=Make menu item unchecked
+DeleteItem=Delete menu item (with submenus)
+RemoveItem=Remove item from menu (but don't destroy)
+ExecuteItem=Execute menu item
+SaveMenu=Save menu tree
+
+[QuickInfoForm]
+Caption=Quick info about window
+WndText=Window text
+WndClass=Window class
+Coord=Co-ordinates
+Size=Size
+Visible=Window visible
+Enabled=Window enabled
+Topmost=Window topmost
+GotoWindow=Go to this window
+
+[QuickSearchForm]
+Caption=Window search
+WndText=Window text
+WndClass=Window class
+SearchIn= Serch in... 
+SearchInTop=Top windows
+SearchInChild=Child windows of current window
+SearchInAll=All windows in system
+SearchInProcWnd=Windows, owned by current process
+OK=OK
+Cancel=Cancel
+
+[FoundWindowsForm]
+Caption=List of found windows
+
+[ChangeSizeForm]
+Caption=Size and co-ordinates
+Coords=Co-ordinates
+Size=Size
+Width=Width
+Height=Height
+QuickPos= Quick window positioning 
+_TopLeft=Top left corner
+_Top=Top side
+_TopRight=Top right corner
+_Left=Left side
+_Center=Center
+_Right=Right
+_BottomLeft=Bottom left corner
+_Bottom=Bottom side
+_BottomRight=Bottom right corner
+Crop=Crop, if window too big
+Shrink=Shrink, if window smaller than screen
+UseDesktop=Use Desktop space only
+
+[StylesForm]
+Caption=Additional window parameters
+Styles=Window styles
+ExStyles=Extended window styles
+Module=Module file name
+TextViaGetText=Window text via Get\SetWindowText
+EditHint=Change value
+AppInstance=Application instance
+WindowID=Window identifier
+UserData=User data
+ControlID=Window control ID
+ChangeWindowText=Update window text
+BigIcon=BIG_ICON (Double click to save icon)
+SmallIcon=SMALL_ICON (Double click to save icon)
+_Icons= Icons 
+Atom=Class atom
+ClassStyle=Class style
+ModuleViaInj=Get module name via DLL injection
+CommandLineViaInj=Get command line via DLL injection
+CommandLine=Command line
+_Undecoded_bits=Not decoded: 
+WinStyleInfo=Window styles information
+WindowStyles=Window styles
+WindowExStyles=Window extended styles
+Class= Class 
+CopyToClip=Copy style to Clipboard
+CopyLineToClip=Copy selected line to Clipboard
+CopyAllStylesToClip=Copy all styles to Clipboard
+VisualStyleEd=Visual style editor
+VisualExStyleEd=Visual extended style editor
+
+[StyleEditForm]
+Caption=Visual style editor
+StyleBits=Bits of window style
+Value=Value
+ClearBits=Clear all bits
+RestoreBits=Restore start value
+AvailStyles=Available styles
+ActiveStyles=Active styles
+Apply=Apply changes
+Cancel=Cancel
+StyleName=Style name
+StyleVal=Value
+
+[AllVars]
+NotSuppIn95=This function not supported in Windows95/98
+_IWS_ABOUT=About this program...
+_WindowNotReply=<No reply from window>
+_WndClassNotFound=Can't read window class name
+_CantReadWndText=<Can't read window text>
+_NoWindowFoundTxt=Window not exists
+_NoWindowsFound=Windows with selected parameters not found
+_ChangeWndText=Change window text
+_EnterNewWndText=New window text
+_OneFlagMustBeOn=One or more merging parameter must be selected
+_Coordinates=Co-ordinates
+_EnterNewValue=Enter new value
+_Value=Value:
+_MustBeInteger=Value must be integer
+_MustBeFP=Value must be integer of float point number
+_CantModifyParameter=Can't change parameter
+_CantSaveFile=Can't save file %s.
+_CantGetProcessInfo=Can't get process information
+_CantApplyOperationToMenu=Can't apply operation to menu item
+_NoWindowFound=--------
+_NoMenuIDFound=--------
+_Has=Yes
+_Hasnt=None
+_InvalidMessage=Unknown message
+_CTP=Can't change thread priority
+_CPP=Can't change process priority
+_CRT=Can't unfreeze thread
+_CST=Can't suspend thread
+_CCWT=Can't change window text
+_ERROR=Error
+_MESSAGE=Message
+_WARNING=Warning
+_OnlyME2000XP=Supported in Windows Me/2000/XP only
+_OpenThreadFailed=Can't open thread
+_EmptyMenuItem=<Empty line>
+_Please_Wait=Please wait. Window scanning in progress.
+_JustPleaseWait=Please wait
+_OK=OK
+_Cancel=Cancel
+_FindNext=Find next
+_DecimalValue=Decimal value: 
+_TotalMessagesCount=Messages selected: %d
+_Question=Question
+_CantOpenProcess=Can't open process with desired rights
+_NoWin32HlpPath=File Win32.hlp not found. Please check path to file in program options.
+_CantGetDataFromToolbar=Can't get data from toolbar
+_WindowCaptured=Window data captured
+_WindowProperties=Window properties: 
+_WindowState=Window state: 
+_VisibilityLetters=VAT
+_Minimized=Minimized
+_Maximized=Maximized
+_Normal=Normal
+_BaloonHintNotAvail=Baloon hints not available
+_InvalidTemplate=Invalid template
+_HexValue=Hexadecimal value:
+
+[WindowTreeForm]
+Caption=Window tree
+ScanTree=Scan window tree
+Collapse=Collapse window tree
+Expand=Expand window tree
+ExpandSel=Expand selected item
+Search=Search window in tree
+FindNext=Find next window
+SaveTreeInFile=Save window tree in text file
+ShowHandles=Show window handles as...
+DontShow=Don't show
+Decimal=Decimal
+Hex=Hexadecimal
+AllWindows=All windows in system
+OnlyCurProcess=Only windows, owned by current process
+BriefInfo=Brief information about window
+
+[AboutForm]
+Caption=About this program...
+Site=InqSoft site
+Mail=Send e-mail to author
+
+[OptionsForm]
+Caption=Program options
+Language=Language
+UseAdvScanning=Use advanced scanning mode
+WCA=Window class icons
+DontShow=Don't show
+OnlyKnown=Only for all-known classes
+AnalyzeName=Analyze class name
+UseMagnet="Magnetic" desktop borders
+UseTips=Show tips at start
+ScanOnlyVisible=Scan only visible windows
+PathToWin32HLP=Path to help file (win32.hlp)
+PauseBeforeCapturing=Pause before screen/window capturing, in milliseconds
+AutoRescanToolbars=Rescan toolbars automatically
+StorePanelState=Store main window panels state
+Interface=Interface
+Scanning=Scanning
+Other=Other
+QuickCap=Quick capturing
+EnableCapByHK=Enable capturing by hot key
+FlashingIconInTray=Flashing tray icon after capturing
+PopupHint=Popup window/hint
+HideAfter=Hide hint after
+Seconds=sec.
+Hint_none=None
+Hint_Popup=Popup hint (Windows ME/2000/XP)
+Hint_Window=Information window
+LupePeriod=Lupe update period, in milliseconds
+OnMouseMove=Only when mouse moves
+
+[TipsAndTricksForm]
+Caption=Tips and tricks
+DoYouKnow=Do you know, what...
+NextTip=Next tip
+PrevTip=Previous tip
+ShowTips=Show tips at start
+
+[PowerSenderForm]
+Caption=PowerSender
+Message=Message
+Target=Message target
+SelectedWindow=Selected window
+AllWindows=All windows
+SendMessageNow=Send message now!
+Timeout=Timeuot
+Parameters= Message parameters 
+Buffers= Buffers 
+ViewWParam=View wParam buffer
+ViewLParam=View lParam buffer
+lParamBS=lParam buffer size
+wParamBS=wParam buffer size
+_BinaryData=Binary block
+_NumericData=Number
+_StringData=String
+_BufferData=Buffer
+_InvalidMessageParameter=Invalid message parameter
+_Nil_string_pointer=Empty pointer to string
+_Invalid_string_pointer=Invalid pointer to string
+FromFile=From file...
+_SHEd=HEX editor
+_BufferViewer=Buffer viewer
+
+[MsgFilterForm]
+Caption=Message filter
+SelectAll=Select all
+Clear all=Clear all
+MessageGroups= Message groups 
+Keyboard=Keyboard
+Mouse=Mouse
+Clipboard=Clipboard
+Dialog=Dialog
+NonClient=Non-client
+General=General
+
+[HEXenhammERForm]
+Copy=Copy
+InsertReplace=Insert/replace
+BytesInLine=Bytes in line
+FontSize=Font size
+BytesInColumn=Bytes in column
+
+[DropperToolForm]
+Caption=Color capturing tool
+Red=Red
+Green=Green
+Blue=Blue
+HTMLCode=HTML code
+DelphiCode=Delphi code
+DelphiColor=Delphi color
+WinAPIColor=WinAPI color
+CopyToClipboard=Copy to clipboard
+
+[ToolbarScanSettingForm]
+Caption=Toolbar scanner settings
+StartID=Start ID value
+EndID=End ID value
+SwapIDs=Swap IDs
+
+[ToolPanelForm]
+Caption=Tools
+ToolbarScanner=Toolbar scanner
+Capture=Screen/window capturing tool
+Dropper=Color capturing tool (dropper+magnifying glass)
+PowerRipper=Window data PowerRipper
+ScreenMeter=ScreenMeter with lupe
+
+[ToolbarAnalyzerForm]
+Caption=Toolbar scanner
+_FullButtonCount=Total button count
+_FoundButtonCount=Buttons found
+_ButtonOverflow=Too many buttons found. Abort possibly incorrent scanning?
+_OperationFailed=Operation failed
+_ButtonNumber=Index
+_ButtonText=Button text
+_ButtonID=Button ID
+_ButtonState=State
+_ButtonStyle=Style
+_ChangeState=Change state
+ScanToolbar=Scan toolbar
+ScanWOInjection=Scan toolbar without DLL injection
+SaveToFile=Save button list to file
+Enable=Enable button
+Disable=Disable button
+Remove=Remove button
+Launch=Emulate keypress
+
+[ScreenShotForm]
+Caption=Screen/window capturing tool
+ColorDepth=Color depth
+CaptureDesktop=Capture Desktop
+CaptureWindow=Capture selected window
+ZoomIn=Zoom in
+ZoomOut=Zoom out
+CopyToClipboard=Copy to clipboard
+SaveToFile=Save to file
+ApplyCD=Apply new color depth
+EntireWindow=Entire window
+ClientArea=Client area only
+SetFocusToWnd=Set focus to window before capturing
+ExportOptions=Image export options
+
+[FindDialog]
+Caption=Find text or data...
+EnterData=Enter hex or text data to search for:
+Find=Find
+SearchAs=Search data as... 
+Autodetect=Autodetect
+Text=Text
+Binary=Binary data
+NoCase=Ignore case
+
+[MemoryEditorForm]
+Caption=Process memory editor
+ReadMemory=Read process' memory
+WriteMemory=Write data to process' memory
+Find=Find data/text
+FindNext=Find next
+Save=Save to file
+Load=Load from file
+MemScan=Scan process' address space
+GotoPosition=Go to RVA/position/offset
+BytesInLine=Bytes in line
+BytesInColumn=Bytes in column
+FontSize=Font size
+Size=Size
+256b=256 bytes
+1K=1 kilobyte
+16K=16 kilobytes
+64K=64 kilobytes
+256K=256 kilobytes
+1M=1 megabyte
+_ConfirmWriteMem=Confirm writing into process' memory
+_InvalidRVA=Invalid RVA entered. 
+_InvalidSize=Invalid block size entered.
+_CantReadProcessMemory=Can't read data from process' memory
+_CantWriteProcessMemory=Can't write into process memory
+_DataTooShort=Real data size less than entered 'Size'
+_DataTooLong=Real data size more than entered 'Size'. Truncate data?
+_DataNotFound=No data found
+Cut=Cut
+Copy=Copy
+Paste=Paste
+Delete=Delete
+GetRealSize=Write real size of data block into "Size" field
+NoRVA=Zero-based offsets (without base RVA)
+_NAN=Not a number
+NumericTypes=Numeric types
+_GoByPointer=Go to pointer under cursor
+
+[PowerRipperForm]
+Caption=PowerRipper
+Method= Method of data grabbing 
+GrabData=Grab data now!
+Options=Ripping options
+
+[MemoryMapForm]
+Caption=Process' address space scanner
+AccAreas=Accessible memory areas
+DontShowInaccessible=Don't show inaccessible areas
+Load=Load
+Refresh=Refresh
+Cancel=Canel
+ProtAttr=Protection attributes
+State=Page state
+Type=Page type
+Merge=Merge|adjacent areas
+Addr=Address range
+Size=Size
+Protection=Protection
+PState=State
+Type=Type
+
+[ScreenMeterForm]
+Caption=ScreenMeter with lupe
+Copy2Clip=Copy to clipboard|If you want to "freeze" co-ordinates, press Ctrl
+Copy2Clip2=Copy to clipboard|If you want to change zero point, press Shift
+Zoom=Zoom
+Coords=Co-ordinates
+Screen=Screen
+Window=Window
+Client=Client area
+MeasureDistance=Measure distance between points
+Help=Help (Russian only)
+Distance=Distance (in pixels)
+dX=Distance on X axis
+dY=Distance on Y axis
+DirectD=Dist. between points
+
+[RippingOptionsForm]
+Caption=Power Ripper options
+UseTabs=Use Tab charachers
+UseSpaces=Use Space characters
+UseUserDef=Use user-defined strings
+UseTemplate=Use template for all levels
+IndentMethod= How to show indent in tree-like structures 
+
+[GotoRVAForm]
+Caption=Goto RVA/position/offset
+RVAPosOfs=RVA/position/offset
+Method=GoTo method
+Autodetect=Autodetect
+ToRVA=To RVA
+ToOffset=To position in block
+ToCurOffset=To offset from current position
+_InvalidRVAorOffset=Invalid RVA or offset
+
+[ExportOptionsForm]
+Caption=Image export settings
+GIFOptions= GIF export options 
+JPEGOptions= JPEG export options 
+PNGOptions= PNG export options 
+Colors=Color count
+Dithering=Dithering
+Compression=Compression level
+JPEGProgressive=Progressive
+Filters= Filters 
+fNone=No filtering
+fSub=Sub
+fUp=Up
+fAverage=Average
+fPaeth=Paeth
+
+[Tips]
+Caption=InqSoft Window Scanner tips and tricks
+1=...you can download latest version of this and other programs from http://inqsoft.tsx.org (or http://kickme.to/inqsoft)...
+2=...you can use InqSoft Window Scanner as external tool in your programs...
+3=...if you want to use InqSoft Window Scanner in your software, you need IWS SDK...
+4=...if you "lose" list of messages, just delete message name in drop-down list header...
+5=...you can close this window just pressing Escape key...

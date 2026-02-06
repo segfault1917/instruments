@@ -1,0 +1,35 @@
+#include "resource.h"
+
+#define IDD_DIALOGCUT                   101
+#define IDI_ICON1                       102
+#define IDC_CUTFILENAME                 1000
+#define IDC_SELECTCUT                   1001
+#define IDC_CUTSIZE                     1002
+#define IDC_CUT                         1003
+#define IDC_COMBINEFILENAME             1004
+#define IDC_SELECTCOMBINE               1005
+#define IDC_COMBINE                     1006
+#define IDC_STATIC1                     1007
+#define IDC_STATIC2                     1008
+#define IDC_STATIC3                     1009
+#define IDC_STATIC4                     1010
+
+IDD_DIALOGCUT DIALOG DISCARDABLE  0, 0, 223, 141
+STYLE DS_CENTER | WS_MINIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Smallwaves'asm studio!--File Cut programme."
+FONT 10, "System"
+BEGIN
+    GROUPBOX        "Cut File",IDC_STATIC1,5,5,211,62
+    GROUPBOX        "Combine files",IDC_STATIC3,5,75,210,60
+    EDITTEXT        IDC_CUTFILENAME,15,20,135,15,ES_AUTOHSCROLL
+    PUSHBUTTON      "Select file",IDC_SELECTCUT,155,15,55,20
+    CTEXT           "Cut Size:",IDC_STATIC2,30,45,50,10
+    EDITTEXT        IDC_CUTSIZE,85,45,40,12,ES_AUTOHSCROLL
+    LTEXT           "k",IDC_STATIC4,130,45,10,10
+    PUSHBUTTON      "Cut",IDC_CUT,155,40,55,20
+    EDITTEXT        IDC_COMBINEFILENAME,15,90,125,15,ES_AUTOHSCROLL
+    PUSHBUTTON      "Select file",IDC_SELECTCOMBINE,150,85,55,20
+    PUSHBUTTON      "Combine",IDC_COMBINE,150,110,55,20
+END
+
+IDI_ICON1               ICON    DISCARDABLE     "asmcut.ico"

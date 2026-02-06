@@ -1,0 +1,11 @@
+ Assembling: D:\RadASM\Masm\Projects\FileConnector\Data\main.asm
+D:\RadASM\Masm\Projects\FileConnector\Data\main.asm(5) : error A2008: syntax error : dword
+D:\RadASM\Masm\Projects\FileConnector\Data\main.asm(18) : error A2136: too many arguments to INVOKE
+ Том в устройстве D имеет метку PROGS
+ Серийный номер тома: E425-1600
+
+ Содержимое папки D:\RadASM\Masm\Projects\FileConnector\Data
+
+14.01.2011  23:32               372 main.asm
+               1 файлов            372 байт
+               0 папок   7 144 120 320 байт свободно

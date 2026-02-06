@@ -1,0 +1,1 @@
+eax ax al ah ebx bx bl bh ecx cx cl ch edx dx dl dh esi si edi di ebp bp esp sp cs ds es ss gs fs

@@ -1,0 +1,4 @@
+[Parameters]
+FormEditor=0
+Description=Console application
+MainFile=New.asm

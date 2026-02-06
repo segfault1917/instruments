@@ -1,0 +1,76 @@
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+;
+;                         Add In Dialog Template
+;
+;   To use this template, globally replace the expression [name] with
+;   the name of the procedure you require before you use it.
+;
+;   Ensure that the following line is included in the file that the dialog
+;   will be used in so that the macros that make it work are available.
+;
+;   include \masm32\include\dialogs.inc
+;
+;   Uncomment and place the following 2 prototypes with the rest
+;   of the prototypes for your application.
+;
+;   [name]     PROTO :DWORD,:DWORD
+;   [name]Proc PROTO :DWORD,:DWORD,:DWORD,:DWORD
+;
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+[name] proc Instance:DWORD,Parent:DWORD
+
+    Dialog "Blank Dialog Box", \            ; caption
+           "MS Sans Serif",8, \             ; font,pointsize
+            WS_OVERLAPPED or \              ; styles for
+            WS_SYSMENU or DS_CENTER, \      ; dialog window
+            2, \                            ; number of controls
+            50,50,190,100, \                ; x y co-ordinates
+            1024                            ; memory buffer size
+
+    DlgButton "OK",    WS_TABSTOP,140, 5,40,12,IDOK
+    DlgButton "Cancel",WS_TABSTOP,140,19,40,12,IDCANCEL
+
+    CallModalDialog Instance,Parent,[name]Proc,ADDR Instance
+
+    ret
+
+[name] endp
+
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+[name]Proc proc hWin:DWORD,uMsg:DWORD,wParam:DWORD,lParam:DWORD
+
+    .if uMsg == WM_INITDIALOG
+      invoke SendMessage,hWin,WM_SETICON,1,
+                         FUNC(LoadIcon,NULL,IDI_APPLICATION)
+    ; -------------------------------------
+    ; return 1 to set focus to 1st control
+    ; -------------------------------------
+      mov eax, 1
+      ret
+
+    .elseif uMsg == WM_COMMAND
+      .if wParam == IDOK
+    ; ------------------------
+    ; code for OK button here
+    ; ------------------------
+      .elseif wParam == IDCANCEL
+        jmp quit_dialog
+      .endif
+
+    .elseif uMsg == WM_CLOSE
+      quit_dialog:
+      invoke EndDialog,hWin,0
+
+    .endif
+
+    ; -------------------------------
+    ; return zero for default action
+    ; -------------------------------
+    xor eax, eax
+    ret
+
+[name]Proc endp
+
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл

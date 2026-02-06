@@ -1,0 +1,22 @@
+
+#include <\masm32\include\resource.h>
+       
+#define IDD_DIALOG1 101
+#define IDC_LIST1   1000
+
+//
+// Dialog
+//
+
+IDD_DIALOG1 DIALOG DISCARDABLE  0, 0, 188, 130
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "DirectDraw Test"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "Close",IDCANCEL,68,109,50,14
+    LISTBOX         IDC_LIST1,7,7,174,97,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+
+

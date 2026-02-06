@@ -1,0 +1,8 @@
+MessageBox - Minimal application without resources.
+
+++++++++++++++++++++++First Steps Zone+++++++++++++++++++++++++++++++++
++Код сгенерирован с помощью шаблона (Template) к RadAsm 2.2.0.0       +
++Youtube: youtube.com/@firststepsforward. Сайт: assembler-code.com.   +
++Дополнительную информацию, программы, исходники можно найти на сайте.+
++++++++++++++++++++++assembler-code.com++++++++++++++++++++++++++++++++
+

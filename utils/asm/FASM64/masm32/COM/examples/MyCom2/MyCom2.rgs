@@ -1,0 +1,26 @@
+HKCR
+{
+	MyCom.MyCom2.1 = s 'MyCom2 Class'
+	{
+		CLSID = s '{F8CE5E43-1135-11d4-A324-0040F6D487D9}'
+	}
+	MyCom.MyCom2 = s 'MyCom2 Class'
+	{
+		CLSID = s '{F8CE5E43-1135-11d4-A324-0040F6D487D9}'
+		CurVer = s 'MyCom.MyCom2.1'
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {F8CE5E43-1135-11d4-A324-0040F6D487D9} = s 'MyCom2 Class'
+		{
+			ProgID = s 'MyCom.MyCom2.1'
+			VersionIndependentProgID = s 'MyCom.MyCom2'
+			ForceRemove 'Programmable'
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			'TypeLib' = s '{F8CE5E42-1135-11d4-A324-0040F6D487D9}'
+		}
+	}
+}

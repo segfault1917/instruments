@@ -1,0 +1,421 @@
+//-----------------------------------------------------------
+[frmMain]
+Add				= Добавить
+Delete				= Удалить
+File				= Файл
+New...				= Новый...
+Open...				= Открыть...
+Save				= Сохранить
+Save As...			= Сохранить как...
+Recent				= Последние файлы
+Open project...			= Открыть проект...
+Save project			= Сохранить проект
+Save project as...		= Сохранить проект как...
+Export to HTML...		= Экспорт в HTML...
+Print				= Печать
+Exit				= Выход
+Edit				= Правка
+Undo				= Отменить
+Redo				= Повторить
+Cut				= Вырезать
+Copy				= Копировать
+Paste				= Вставить
+Symbols case			= Регистр символов
+lower				= нижний
+UPPER				= ВЕРХНИЙ
+Every Word From Capital Letter	= Каждое Слово С Большой Буквы
+Add symbols			= Добавить символ
+left				= слева
+right				= справа
+Delete symbols			= Удалить символ
+Delete spaces on the left	= Удалить пробелы слева
+Delete spaces on the right	= Удалить пробелы справа
+Comments			= Комментарий
+Find...				= Найти
+Find next			= Найти следующий
+Replace				= Заменить
+Go to...			= Перейти
+Project				= Проект
+Refresh source code		= Обновить исходный код
+Compile				= Компилировать
+Compile [DOS]			= Компилировать [DOS]
+Run				= Запустить
+Debug				= Отладка
+Refresh source before compile	= Обновлять исходник перед компиляцией
+Open files of the project	= Открыть файлы проекта
+Save files of the project	= Сохранить файлы проекта
+Open folder of the project	= Открыть папку проекта
+Command line parameters...	= Параметры командной строки...
+Apply settings			= Применить настройки
+Program reset			= Завершить программу
+Service				= Сервис
+Create control			= Создать контрол
+Standard			= Стандартный
+Button				= Button
+Static				= Static
+Extended			= Расширенны
+Memo				= Memo
+RichEdit			= RichEdit
+CheckBox			= CheckBox
+RadioButton			= RadioButton
+ComboBox			= ComboBox
+ListBox				= ListBox
+GroupBox			= GroupBox
+Advanced			= Дополнительный
+Image				= Image
+TrayIcon			= TrayIcon
+Shape				= Shape
+Bevel				= Bevel
+OpenDialog			= OpenDialog
+SaveDialog			= SaveDialog
+Special insertion		= Специальная вставка
+if-else				= if-else
+while				= while
+repeat				= repeat
+wsprintf			= wsprintf
+MessageBox			= MessageBox
+Macros				= Макрос
+Start recording			= Начать запись
+Suspend record			= Приостановить запись
+Renew record			= Возобновить запись
+Stop record			= Остановить запись
+Execude				= Выполнить
+Search for API-functon		= Найти API-функцию
+Zoom In				= Увеличить
+Zoom Out			= Уменьшить
+Save position			= Сохранить позицию
+Reset options			= Сбросить настройки
+Options				= Настройки
+Window				= Окно
+Form edit			= Редактор форм
+Code edit			= Редактор кода
+Object_inspector		= Инспектор объектов
+Code Explorer			= Исследователь кода
+Variables editor		= Редактор переменных
+Help				= Помощь
+Help...				= Помощь...
+About...			= О программе...
+Bring to front			= На передний фон
+Send to back			= На задний фон
+Rename				= Переименовать
+Find in source code		= Найти в исходном коде
+not found:			= не найден:
+//-----------------------------------------------------------
+[frmCodeExplorer]
+Code Explorer 		= Исследователь кода
+Go to Decraration 	= Перейти на определение
+Full Expanding 		= Открыть все
+Full Collapsed 		= Закрыть все
+Auto Expanding 		= Всегда открыто
+Options 		= Настроить
+//-----------------------------------------------------------
+[frmCodeInsight]
+Sort by = упорядочить
+none 	= нет
+name 	= имя
+group 	= группа 
+Options = Настроить
+//-----------------------------------------------------------
+[frmCodeInsightOptions]
+General			= Главная
+Lines			= Строки
+Line			= Строка
+Size			= Размер
+Name			= Имя
+Identifier		= Идентификатор
+Parameters		= Параметры
+Parent			= Родитель
+Identifier name		= Имя идентификатора
+Code Insight Options	= Настройки знатока кода
+Caption			= Заголовок
+Color			= Цвет
+OK			= ОК
+Cancel			= Отмена
+Default			= По умолчанию
+Font			= Шрифт
+Bold			= Жирный
+Background		= Фон
+Italic			= Курсив
+//-----------------------------------------------------------
+[frmCodeExplorerOptions]
+OK			= ОК
+Cancel			= Отмена
+Default			= По умолчанию
+Font			= Шрифт
+Bold			= Жирный
+Background		= Фон
+Preview			= Предпросмотр
+Code Explorer Options	= Настройки исследователя кода
+Caption			= Заголовок
+Color			= Цвет
+//-----------------------------------------------------------
+[frmAbout]
+OK	= ОК
+About	= О программе
+//-----------------------------------------------------------
+[frmGoto]
+Goto position		= Перейти
+Destination Line:	= Строка назначения:
+Current Line:		= Текущая строка:
+Last Line		= Последняя строка
+Go To			= Перейти
+Cancal			= Отмена
+//-----------------------------------------------------------
+[frmColor]
+Color select	= Выбор цвета
+Standard	= Стандартный
+Non-standard	= Нестандартный
+Red		= Красный
+Green		= Зеленый
+Blue		= Синий
+String:		= Строка:
+Preview:	= Предпросмотр:
+Select		= Выбрать
+OK		= ОК
+Close		= Закрыть
+//-----------------------------------------------------------
+[frmCursor]
+Select cursor	= Выбор курсора
+Standard	= Стандартный
+From file	= Из файла
+Size:		= Размер:
+Preview:	= Предпросмотр:
+OK		= ОК
+Close		= Закрыть
+//-----------------------------------------------------------
+[frmIcon]
+Select icon	= Выбор значка
+From file	= Из файла
+Standard	= Стандартные
+Preview:	= Предрпосмотр:
+Size:		= Размер:
+Width:		= Ширина:
+Height:		= Высота:
+OK		= ОК
+Close		= Закрыть
+//-----------------------------------------------------------
+[frmLoadImage]
+Load Image		= Загрузка изображение
+From file		= Из файла
+Size:			= Размер:
+Preview:		= Предпросмотр:
+Big			= Большие
+Small			= Маленькие
+OK			= ОК
+Close			= Закрыть
+From file with images	= Из файла с изображениями
+//-----------------------------------------------------------
+[frmObjInspector]
+Object Inspector	= Инспектор объектов
+//-----------------------------------------------------------
+[frmOptions]
+Options			= Настройки
+OK			= ОК
+Program			= Программа
+Language of interface	= Язык интерфейса
+Associations		= Асоциации
+mbp - project files	= mbp - файлы проекта
+asm - code files 	= asm - файлы кода
+rc - resource files	= rc - файлы ресурсов
+inc - include files	= inc - include-файлы
+Other settings		= Другие настройки
+Check MASM at startup	= Проверять MASM при запуске
+Start program after success compile	= Запускать программу после успешной компиляции
+Open all files from project folder	= Открывать все файлы проекта
+Save recent		= Сохранять список исп. файлов
+files			= Файлов
+//-----------------------------------------------------------
+Code Editor		= Редактор кода
+Enable code tips	= Разрешить подсказки
+Auto complete		= Знаток кода
+Auto close braces	= Закрывать скобки
+Show line numbers	= Показывать номера строк
+Show gutter		= Показывать gutter
+Auto close quote	= Закрывать кавычки
+Enable color highlighting	= Подсветка кода
+Style:			= Стиль:
+//-----------------------------------------------------------
+Window			= Окно
+Background		= Фон
+Foreground		= Передний план
+Selection background	= Выбрать фон
+Font color		= Цвет шрифта
+Gutter			= Gutter
+Selection foreground	= Цвет выделения
+Tab width:		= Табуляция
+Click to select font	= Кликните, для выбора шрифта
+Bold			= Жирный
+Italic			= Курсив
+Caret, Line, Edge	= Каретка, Строка, Край
+Caret			= Каретка
+Caret color		= Цвет каретки
+Width:			= Ширина:
+Period:			= Период:
+Line			= Строка
+Error color		= Цвет ошибки
+OK color		= Цвет 'OK'
+Alpha:			= Alpha:
+Right edge		= Правый край
+Edge color		= Цвет края
+Column:			= Колонка:
+
+Comment			= Коментарий
+Font background		= Фон шрифта
+Underline		= Подчеркнутый
+
+Number			= Число
+String			= Строка
+Operator		= Оператор
+OK braces		= Правильные скобки
+Braces			= скобки
+Bad braces		= Неправильные скобки
+Line Number		= Номер строки
+Directive		= Директива
+Command			= Команда
+Register		= Регистр
+Extended		= Расширенное
+Reserved		= Резерв
+
+Controls		= Контролы
+Customizing styles and propertyes of some controls	= Настройка стилей и свойств некоторых контроллов
+Button:		= Button:
+Static:		= Static:
+Edit:		= Edit:
+Memo:		= Memo:
+RichEdit:	= RichEdit:
+CheckBox:	= CheckBox:
+RadioButton:	= RadioButton:
+ComboBox:	= ComboBox:
+ListBox:	= ListBox:
+GroupBox:	= GroupBox:
+Image:		= Image:
+
+MASM		= MASM
+Customizing catalogs and compiler options	= Настройка опций каталогов и компилятора
+Bin Folder:	= Папка Bin
+Help Folder:	= Папка Help
+Include Folder	= Папка Include
+Debugger:	= Отладчик
+rc:		= rc:
+cvtres:		= cvtres:
+ml:		= ml:
+link:		= link:
+//-----------------------------------------------------------
+[frmTextEdit]
+Text Editor	= Редактор текста
+OK		= ОК
+Close		= Закрыть
+//-----------------------------------------------------------
+[frmMasm]
+MASM32 Options	= Параметры MASM32
+Cannot find folder with MASM32. Please, specify a folder with MASM32 or download it on link: = Не удается найти папку с MASM32. Пожалуйста, укажите папку с MASM32 или скачайте его по ссылке:
+Folder with the installed MASM32:	= Папка с установленным MASM32: 
+Do not show this dialog again		= Не показывать этот диалог снова
+OK					= ОК
+Skip					= Пропустить
+//-----------------------------------------------------------
+[frmCmdParam]
+Parameters			= Параметры
+Use command line parameters:	= Использовать параметры командной строки:
+OK				= ОК
+//-----------------------------------------------------------
+[frmCodeEdit]
+Code Edit		= Редактор кода
+Code			= Код
+Resources		= Ресурсы
+Cut			= Вырезать
+Copy			= Копировать
+Paste			= Вставить
+Case of symbols		= Регистр символов
+lower			= нижний
+UPPER			= ВЕРХНИЙ
+Every Word From Capital Letter	= Каждое Слово С Большой Буквы
+Add Symbols		= Добавить символы
+left			= слева
+right			= справа
+Delete_Symbols		= Удалить символы
+Delete spaces on the left	= Удалить пробелы слева
+Delete spaces on the right	= Удалить пробелы справа
+Comments		= Комментарий
+Add			= Добавить
+Delete			= Удалить	
+Special insertion	= Специальная вставка
+if-else			= if-else
+repeat			= repeat
+while			= while
+wsprintf		= wsprintf
+MessageBox		= MessageBox
+Search for API-function	= Найти API-функцию
+Next Page		= Следующая страница
+New Page		= Новая страница
+Close Page		= Закрыть страницу
+Close All		= Закрыть все
+[frmCodeEditStrings]
+Line:		= Строка:
+Columns:	= Столбец:
+Overwrite	= Перезапись
+Modified	= Изменен
+Page		= Страница
+Insert		= Вставка
+//-----------------------------------------------------------
+[frmFltEdit]
+Filter Editor	= Редактор фильтров
+Filter Name	= Имя
+Filter Type	= Тип
+Add		= Добавить
+Delete		= Удалить
+OK		= ОК
+//-----------------------------------------------------------
+[frmProgress]
+Making project...	= Сборка проекта...
+Project:		= Проект:
+Status:			= Статус:
+Total Lines:		= Всего строк:
+Total Controls:		= Всего контролов:
+Current Control:	= Текущий контрол:
+Errors:			= Ошибки:
+Time Elapsed:		= Прошло времени:
+Close			= Закрыть
+Automatically close after successful compile = Автоматически закрыть после успешной компиляции
+//-----------------------------------------------------------
+[frmTemplates]
+New Project	= Новый проект
+OK		= ОК
+Cancel		= Отмена
+//-----------------------------------------------------------
+[frmChars]
+Count:			= Количество:
+OK			= ОК
+Close			= Закрыть
+Add Characters		= Добавить символы
+Symbols:		= Символы:
+AddCharLeft		= Добавить символы слева
+AddCharRight		= Добавить символы справа
+Delete Characters	= Удалить символы
+DelCharLeft		= Удалить сиволы слева
+DelCharRight		= Удалить сиволы справа
+//-----------------------------------------------------------
+[Strings]
+Errors:		= Ошибок:
+Files necessary for assembling of project not found\nMaybe MASM32 is not installed\nor in the settings indicated wrong path\nPath to the folder: %s \nNecessary files:\nrc.exe\ncvtres.exe\nml.exe\nLink.exe = Файлы, необходимые для сборки проекта не найдены\nМожет быть MASM32 не установлен\nили в настройках указан неверный путь\nПуть к папке: %s \nНеобходимые файлы:\nrc.exe\ncvtres.exe\nml.exe\nLink.exe
+Cannot create exe-file	= Не удается создать exe-файл
+Size		= Размер
+is not a valid identifier		= не является правильным идентификатором
+Save the changes in a file		= Сохранить изменения в файле
+TrayIcon is already exists in project	= TrayIcon уже существует в проекте
+Help file help.cmh is not found		= Файл помощи help.cmh, не найден
+It is necessary to select a text	= Необходимо выделить текст
+Cannot find code editor with name:	= Не удалось найти редактор:
+Load options by default?		= Загрузить настройки по умолчанию?
+Cannot open a folder with a project	= Не удалось открыть папку проекта
+Cannot terminate process		= Не удалось завершить процесс
+File not found:\n			= Файл не найден:\n
+Cannot find component with name:	= Не могу найти компонент с именем:
+Cannot close this page			= Не удалось закрыть эту страницу
+It is necessary to do the choice	= Необходимо сделать выбор
+Cannot apply a color			= Не удалось применить цвет
+Copy chosen file into the folder with a project (Recommended)?	= Копировать выбранный файл в папку с проектом (Рекомендуется)?
+Cannot copy a file			= Не могу скопировать файл
+bytes					= байт
+Cannot load icon with the name:		= Не удалось загрузить изображение с именем:
+Cannot apply a cursor			= Не удалось применить курсор

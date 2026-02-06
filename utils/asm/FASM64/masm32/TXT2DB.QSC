@@ -1,0 +1,21 @@
+; лллллллллллллллллллллллллллллллллллллллллллллллллллллл
+; This script converts a line of text to DB format so
+; it can be included in the .DATA section of a program.
+; Normally you would select it and use the F12 key in
+; Quick Editor to convert as many lines as you require.
+; лллллллллллллллллллллллллллллллллллллллллллллллллллллл
+selectline
+replace "**",34,"
+linestart
+spaces 4
+text db
+spaces 1
+text "
+lineend
+text ",13,10
+linestart
+selectline
+replace ,""**
+linestart
+down 1
+; лллллллллллллллллллллллллллллллллллллллллллллллллллллл

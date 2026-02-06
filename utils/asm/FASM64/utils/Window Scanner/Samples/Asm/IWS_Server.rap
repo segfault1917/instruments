@@ -1,0 +1,58 @@
+[Project]
+Assembler=masm
+Type=Win32 App
+Description=Simple server for InqSoft Window Scanner
+Backup=$P\Bak\
+Group=1
+GroupExpand=1
+Debug=0
+[MakeDef]
+Menu=1,1,1,1,1,1,1,0
+1=4,O,$B\RC.EXE /v,1
+2=3,O,$B\ML.EXE /c /coff /Cp /Zi /nologo /I"$I",2
+3=5,O,$B\LINK.EXE /SUBSYSTEM:WINDOWS /RELEASE /VERSION:4.0 /LIBPATH:"$L",3,4
+4=0,0,,5
+5=rsrc.obj,O,$B\CVTRES.EXE,rsrc.res
+6=*.obj,O,$B\ML.EXE /c /coff /Cp /nologo /I"$I",*.asm
+11=4,O,$B\RC.EXE /v,1
+12=3,O,$B\ML.EXE /c /coff /Cp /nologo /I"$I",2
+13=5,O,$B\LINK.EXE /SUBSYSTEM:WINDOWS /DEBUG /VERSION:4.0 /LIBPATH:"$L",3,4
+14=0,0,,5
+15=rsrc.obj,O,$B\CVTRES.EXE,rsrc.res
+16=*.obj,O,$B\ML.EXE /c /coff /Cp /nologo /I"$I",*.asm
+[MakeFiles]
+0=IWS_Server.rap
+1=IWS_Server.rc
+2=IWS_Server.asm
+3=IWS_Server.obj
+4=IWS_Server.res
+5=IWS_Server.exe
+6=IWS_Server.def
+7=IWS_Server.dll
+8=IWS_Server.txt
+9=IWS_Server.lib
+10=IWS_Server.mak
+[Files]
+1=IWS_Server.Asm
+2=IWS_Server.Inc
+3=IWS_Server.Rc
+4=IWS_Server.dlg
+[Size]
+1=2147483648,2147483648,2147483648,2147483648,175
+4=2147483648,2147483648,2147483648,2147483648
+3=2147483648,2147483648,2147483648,2147483648,23
+2=2147483648,2147483648,2147483648,2147483648,0
+[BookMark]
+0=
+1=
+2=
+3=
+4=
+5=
+6=
+7=
+8=
+9=
+[BreakPoint]
+[Resource]
+1=MAIN_ICON,1,2,IWS_Server.ico

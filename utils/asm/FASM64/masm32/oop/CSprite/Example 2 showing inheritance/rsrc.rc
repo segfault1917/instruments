@@ -1,0 +1,15 @@
+#include "\masm32\include\resource.h"
+
+// Main window icon
+
+	100 			ICON 	"res\\icon1.ico"  //big & small icon
+	101				ICON	"res\\small2.ico" //small icon
+// Smiley bitmaps
+
+	200             BITMAP  "res\\1.bmp"
+	201             BITMAP  "res\\2.bmp"
+	202             BITMAP  "res\\3.bmp"
+
+// steps bitmap
+	
+	300				BITMAP	"res\\steps.bmp"

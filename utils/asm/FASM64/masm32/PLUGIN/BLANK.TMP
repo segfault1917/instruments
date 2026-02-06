@@ -1,0 +1,59 @@
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+    .486
+    .model flat, stdcall
+    option casemap :none   ; case sensitive
+
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+    include \masm32\include\windows.inc
+    include \masm32\include\user32.inc
+    include \masm32\include\kernel32.inc
+    include \masm32\include\gdi32.inc
+
+    includelib \masm32\lib\user32.lib
+    includelib \masm32\lib\kernel32.lib
+    includelib \masm32\lib\gdi32.lib
+
+    main PROTO
+
+    ; ---------------------
+    ; literal string MACRO
+    ; ---------------------
+      literal MACRO quoted_text:VARARG
+        LOCAL local_text
+        .data
+          local_text db quoted_text,0
+        .code
+        EXITM <local_text>
+      ENDM
+    ; --------------------------------
+    ; string address in INVOKE format
+    ; --------------------------------
+      SADD MACRO quoted_text:VARARG
+        EXITM <ADDR literal(quoted_text)>
+      ENDM
+
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+    .code
+
+start:
+
+    call main
+
+    invoke ExitProcess,0
+
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+main proc
+
+    invoke MessageBox,0,SADD("Blank Template in MASM32"),SADD("Greetings"),MB_OK
+
+    ret
+
+main endp
+
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+end start

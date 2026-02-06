@@ -1,0 +1,5 @@
+NtQuerySystemInformation PROTO  :DWORD, :DWORD, :DWORD, :DWORD
+NtOpenSection   PROTO  :DWORD, :DWORD, :DWORD
+NtMapViewOfSection  PROTO  :DWORD, :DWORD, :DWORD, :DWORD, :DWORD,:DWORD, :DWORD, :DWORD, :DWORD, :DWORD
+NtUnmapViewOfSection  PROTO  :DWORD, :DWORD
+

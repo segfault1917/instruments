@@ -1,0 +1,69 @@
+###############################################################
+#Линкеры для ументшения кода и экспериментов                  #
+#Папка с masm32\BIN\LINKERS\                                  #
+###############################################################
+
+
+LINK.EXE		- Оригинальный линкер masm32 8 (462 899 байт) Имеет секцию кода .reloc - удаляется ключём /FIXED либо
+				  ключём /MERGE:.reloc=.text убрать также можно
+LINK1.EXE		- Альтернативный линкер (852 296 байт) Имеет секцию кода .reloc - удаляется ключём /FIXED
+				  ключём /MERGE:.reloc=.text убрать нельзя
+LINK2.EXE		- Альтернативный линкер (462 899 байт) не имеет секции кода .reloc, удаляет инфу о компьютере, где проводилась линковка 
+				  но лучше использовать всё-таки ключ /FIXED либо ключ /MERGE:.reloc=.text
+
+64stub.exe		- Заглушка, которая копируется в начало exe файла, убирая надпись:"This program cannot be run in DOS mode" 
+				  и другую служебную инфу, таким образом сокращая файл.				  
+
+Ключи линкера:
+/FIXED
+/STUB:64stub.exe
+/MERGE:.reloc=.text (MERGE:.rdata=.text и т.п.)
+/ALIGN:16               
+
+Для RadAsm: Project->Project Options->Link
+Линкеры и 64stub.exe должны находиться в папке masm32\BIN\LINKERS\
+/ALIGN:16  выравнивания секций в исполняемом файле по границе в 16 байт. Это означает, что каждая секция будет выровнена по адресу, кратному 16.
+Можно обрезать конец файла WinHex-ом - размер будет ещё меньше.
+Больше инфы о секциях - смотри в фале Лекция.pdf
+
+Пример строки линкера и кода. Наименьший размер ():
+;------------------------Строка линкера для RadAsm------------------------------------------
+LINK2.EXE:
+5,O,$B\LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:
+размер: 592 байта
+
+LINK1.EXE:
+5,O,$B\LINK1.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:
+размер: 672 байта
+
+LINK.EXE:
+5,O,$B\LINK.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:
+размер: 672 байта
+;-----------------------------------------------код-----------------------------------------
+;
+.386
+.model flat, stdcall
+option casemap:none
+
+
+include windows.inc
+include kernel32.inc
+include user32.inc
+includelib user32.lib
+includelib kernel32.lib
+;Если .data не указать, то её и не будет
+;.data
+;MsgCaption      db "Smalest Prog",0
+;MsgBoxText      db "Win32 Assembly is Great!",0
+.code
+start:
+jmp @f
+MsgCaption      db "Smalest Prog",0
+MsgBoxText      db "Win32 Assembly is Great!",0
+@@:
+	invoke MessageBox, NULL,addr MsgBoxText, addr MsgCaption, MB_OK
+	invoke ExitProcess,NULL
+end start

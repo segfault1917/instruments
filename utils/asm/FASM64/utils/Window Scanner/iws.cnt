@@ -1,0 +1,29 @@
+:BASE iws.hlp
+1 Общая информация о программе
+2 История создания программы=Историясозданияпрограммы@iws.hlp
+2 InqSoft Window Scanner - что это такое?=main@iws.hlp
+2 Проекты автора=AnotherProjects@iws.hlp
+2 Обратная связь (сайт и e-mail автора)=ContactMe@iws.hlp
+1 Интерфейс программы
+2 Главное окно программы=Главноеокнопрограммы@iws.hlp
+2 Получение информации об окне по "горячим клавишам"=WindowInfoByHotkey@iws.hlp
+2 Дерево окон=WindowTree@iws.hlp
+2 Просмотр и управление меню окна=WindowMenu@iws.hlp
+2 Поиск окон=WindowSearch@iws.hlp
+2 Расширенная отправка сообщений=PowerSender@iws.hlp
+2 Редактирование памяти процесса=MemoryEditor@iws.hlp
+2 Визуальное редактирование стиля окна=VisEditStyle@iws.hlp
+2 Панель инструментов=ToolPanel@iws.hlp
+2 Сканер toolbar'ов=ToolBarScanner@iws.hlp
+2 Управление toolbar'ами из InqSoft Sign 0f Misery=ToolbarsInS0M@iws.hlp
+2 Захват изображения с экрана=CaptureImage@iws.hlp
+2 Захват цвета с экрана=CaptureColor@iws.hlp
+2 Универсальный захват данных=PowerRipper@iws.hlp
+2 Лупа-измеритель=ScreenMeter@iws.hlp
+2 Использование шестнадцатиричного редактора=Hexenhamming@iws.hlp
+2 Настройки программы=Options@iws.hlp
+1 InqSoft Window Scanner SDK
+2 InqSoft Window Scanner SDK=InqSoftWindowScannerSDK@iws.hlp
+2 Получение данных от InqSoft Window Scanner=GettingData@iws.hlp
+2 Связь с InqSoft Window Scanner из программ на Delphi=DelphiAndIWS@iws.hlp
+2 Связь с InqSoft Window Scanner из программ на Assembler=AsmAndIWS@iws.hlp

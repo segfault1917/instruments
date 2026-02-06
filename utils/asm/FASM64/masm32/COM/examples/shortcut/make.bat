@@ -1,0 +1,1 @@
+\masm32\BIN\BLDALL.BAT makelink

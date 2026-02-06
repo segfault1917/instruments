@@ -1,0 +1,53 @@
+; ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл
+
+    call comment
+    newline
+    text     .486                       {comment} create 32 bit code{lf}
+    text     .model flat, stdcall       {comment} 32 bit memory model{lf}
+    text     option casemap :none       {comment} case sensitive{lf}
+    newline
+    text     include \masm32\include\windows.inc{lf}
+    text     include \masm32\include\masm32.inc{lf}
+    text     include \masm32\include\gdi32.inc{lf}
+    text     include \masm32\include\user32.inc{lf}
+    text     include \masm32\include\kernel32.inc{lf}
+    text     include \masm32\include\Comctl32.inc{lf}
+    text     include \masm32\include\comdlg32.inc{lf}
+    text     include \masm32\include\shell32.inc{lf}
+    text     include \masm32\include\oleaut32.inc{lf}
+    newline
+    text     includelib \masm32\lib\masm32.lib{lf}
+    text     includelib \masm32\lib\gdi32.lib{lf}
+    text     includelib \masm32\lib\user32.lib{lf}
+    text     includelib \masm32\lib\kernel32.lib{lf}
+    text     includelib \masm32\lib\Comctl32.lib{lf}
+    text     includelib \masm32\lib\comdlg32.lib{lf}
+    text     includelib \masm32\lib\shell32.lib{lf}
+    text     includelib \masm32\lib\oleaut32.lib{lf}
+    newline
+    call comment
+    newline
+    text     .data{lf}
+    newline
+    newline
+    newline
+    text     .code{lf}
+    newline
+    call comment
+    newline
+    text start:{lf}
+    newline
+    call comment
+    newline
+    newline
+    newline
+    newline
+    call comment
+    newline
+    text end start{lf}
+
+    exit
+
+    comment:
+      text {comment} ллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл{lf}
+    retn

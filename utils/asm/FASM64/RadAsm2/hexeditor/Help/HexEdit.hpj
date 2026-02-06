@@ -1,0 +1,29 @@
+; This file is maintained by HCW. Do not modify this file directly.
+
+[OPTIONS]
+LCID=0x409 0x0 0x0 ; English (United States)
+REPORT=Yes
+CONTENTS=^Contents      ; First topic to show on open
+TITLE=Hex Editor
+COPYRIGHT=(c) Ewayne Wagner, All Rights Reserved
+HLP=HexEdit.hlp
+
+[FILES]
+HexEdit.rtf
+
+[MAP]
+^Contents=1
+^Edit_Controls=2
+^Features=3
+^File_Controls=4
+^Info=5
+^Notify=6
+^Offset=7
+^Operation=8
+^Options=9
+^Text_Controls=10
+^ToDo=11
+^Tools=12
+
+[WINDOWS]
+main="Hex Editor",(525,25,425,600),20736,(r16777213),(r15266815),f2

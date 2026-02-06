@@ -1,0 +1,28 @@
+// -------------------------------------------------------------------------------
+//  CoLib.rc    Common resources to be used as a template in com server object
+// 
+//  Copyright (c) 7/28/00  Ernest Murphy
+//  For educational use only. Any commercial re-use only by written license
+//  Beta 1.0   8/5/00
+// 
+//  8/6  Added IDD_CONTROL_BITMAP
+// -------------------------------------------------------------------------------
+
+#define IDD_TypeLib                 1
+#define IDD_RGS_SCRIPT              100
+#define IDS_FORCE_REMOVE            200
+#define IDS_NO_REMOVE               201
+#define IDS_MODULE                  202
+#define IDS_TypeLib                 203
+#define IDS_REGISTRY                204
+
+#define IDD_CONTROL_BITMAP          299
+
+STRINGTABLE MOVEABLE IMPURE LOADONCALL DISCARDABLE
+BEGIN
+    IDS_FORCE_REMOVE,	"ForceRemove"
+    IDS_NO_REMOVE,	"NoRemove"
+    IDS_MODULE,         "%MODULE%"
+    IDS_TypeLib         "TypeLib"
+    IDS_REGISTRY        "REGISTRY"
+END

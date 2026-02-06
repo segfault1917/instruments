@@ -1,0 +1,5 @@
+[Parameters]
+FormEditor=1
+Description=Window template
+MainFile=New.asm
+ResFile=New.rc

@@ -1,0 +1,655 @@
+<HTML>
+<HEAD>
+<title>Class HTML List</title>
+</HEAD>
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#0000FF">
+<CENTER>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#7070F0">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+CLASS:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+CSprite
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+AUTHOR:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Thomas Bleeker 
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DATE:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Sept. 20, 2001
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+
+
+
+
+          This is the Sprite Object class.  It defines the basic attributes each
+
+          sprite object will have, and provides opperator methods to modify these
+
+          attributes in run time.<br><br>
+
+          This class has setup methods to get each sprite "orientated" to the
+
+
+
+          drawing DC (setScreenSize, setBitmap, setDrawingDC) and opperator methods
+
+          to change the attributes (move, setSpeed) and lastly a method to work with how
+
+          windows does GDI graphics (draw).
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+CONSTRUCTOR (NONE)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Basic constructor setup, no extra procedures are included.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+destructor (NONE)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Will delete the object bimpate handle (if one is stored to this object), 
+
+               as well as delete the given DC (if one was stored to this object).
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+setBitmap (hBitMap)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Creates a DC for this object and selects the passes hBitmap into it.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+hBitmap
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+   The handle of the bitmap to be used with this object.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+move (VOID)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Randomly moves this sprite object's x-y location, at a random speed.<br>
+
+               NOTE: The spite's location variable are only ajusted, and not redrawn.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+draw (VOID)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Draws the sprite object onto the displayed DC according to its x-y location.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+setSpeed (dwSpeed)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Used to adjust the sprinte objects speed of movement.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+dwSpeed
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+ The value to set the new speed to.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+setScreenSize (dwWidth, dwHeight)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Used to specify the drawing area's sreen size.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+dwWidth
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+      The screen width (DWORD).
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+dwHeight
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+     The screen heigth (DWORD).
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+<tr bgcolor="#ddddff">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+METHOD:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+setDrawingDC (hDC)
+
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="25%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+DESCRIPTION:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Used to set the global DC that is to be displayed with the GUI.  Each
+
+               sprite needs this information such it can draw itself onto the same
+
+               DC and thus be shown.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+hDC
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+     A non volitile DC that this sprite can be drawn onto.
+</font>
+</td>
+</table>
+</td>
+</tr>
+<tr bgcolor="#F1F1F1">
+<td>
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<td width="5%" valign="top"> </td><td width="20%" valign="top">
+<font face="verdana,arial,helvetica" size="1" ><b>
+RETURN:
+</b></font>
+</td>
+<td width="75%">
+<font face="verdana, arial, helvetica" size="2">
+Nothing.
+</font>
+</td>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</table>
+<br>
+<table bgcolor="#666699" cellpadding="0" cellspacing="0" border="0" width="100%">
+<TD>
+<table bgcolor="#666699" cellpadding="4" cellspacing="1" border="0" width="100%">
+</table>
+</td>
+</table>
+<br>
+<br>
+</center>
+<p align="center"><font face="verdana,arial,helvetica" size="1" >MASM Object To HTML Creator V1.0<br>Copyright &copy;2001 NaN Software.<br><a href="http://NaN32ASM.CJB.NET">NAN32ASM.CJB.NET</a></font></p>
+</body>
+</html>
+2ASM.CJB.NET</a></font></p>
+</body>
+</html>

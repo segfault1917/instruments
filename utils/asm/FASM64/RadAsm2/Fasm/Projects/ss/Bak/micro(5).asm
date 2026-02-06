@@ -1,0 +1,18 @@
+; ??? include ??????
+format PE console
+entry start
+
+section '.text' code readable executable
+start:
+    ; ????????? msvcrt.dll
+    mov eax, 0x12345678  ; ????? system()
+    push cmd
+    call eax
+    
+    ; ????? ????? kernel32
+    push 0
+    mov eax, 0x87654321  ; ????? ExitProcess
+    call eax
+
+section '.data' data readable writeable
+cmd db 'nslookup microsoft.com 8.8.8.8',0

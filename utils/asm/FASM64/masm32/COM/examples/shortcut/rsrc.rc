@@ -1,0 +1,10 @@
+// resource.h may be found in Iczelion's tut #10-1
+// it is well worth moving to your /masm32/include/ folder
+#include "\masm32\include\resource.h"
+
+#define IDC_ICON1              1001
+#define IDC_ICON2              1002
+
+
+IDI_ICON1     ICON   MOVEABLE PURE LOADONCALL DISCARDABLE "PLANE.ICO"
+IDI_ICON2     ICON   MOVEABLE PURE LOADONCALL DISCARDABLE "TRFFC14.ICO"

@@ -1,0 +1,54 @@
+Smallest Prog.
+
+++++++++++++++++++++++First Steps Zone+++++++++++++++++++++++++++++++++
++Код сгенерирован с помощью шаблона (Template) к RadAsm 2.2.0.0       +
++Youtube: youtube.com/@firststepsforward. Сайт: assembler-code.com.   +
++Дополнительную информацию, программы, исходники можно найти на сайте.+
++++++++++++++++++++++assembler-code.com++++++++++++++++++++++++++++++++
+
+Уменьшение разимеров файла используется за счёт размещение данных в секции кода
+и использования возможностей линкера (каждый линкер индивидуален) и его ключей.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++Линкеры для ументшения кода и экспериментов                          +
++Папка с masm32\BIN\LINKERS\                                          +
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+LINK.EXE		- Оригинальный линкер masm32 8 (462 899 байт) Имеет секцию кода .reloc - удаляется ключём /FIXED либо
+				  ключём /MERGE:.reloc=.text убрать также можно
+LINK1.EXE		- Альтернативный линкер (852 296 байт) Имеет секцию кода .reloc - удаляется ключём /FIXED
+				  ключём /MERGE:.reloc=.text убрать нельзя
+LINK2.EXE		- Альтернативный линкер (462 899 байт) не имеет секции кода .reloc, удаляет инфу о компьютере, где проводилась линковка 
+				  но лучше использовать всё-таки ключ /FIXED либо ключ /MERGE:.reloc=.text
+64stub.exe		- Заглушка, которая копируется в начало exe файла, убирая надпись:"This program cannot be run in DOS mode" 
+				  и другую служебную инфу, таким образом сокращая файл. Используется совместно с ключём /STUB:64stub.exe				  
+Ключи линкера:
+/FIXED
+/STUB:64stub.exe
+/MERGE:.reloc=.text (MERGE:.rdata=.text и т.п.)
+/ALIGN:16               
+
+Для RadAsm: Project->Project Options->Link
+Линкеры и 64stub.exe должны находиться в папке masm32\BIN\LINKERS\
+/ALIGN:16  выравнивания секций в исполняемом файле по границе в 16 байт. Это означает, что каждая секция будет выровнена по адресу, кратному 16.
+Можно обрезать конец файла WinHex-ом - размер будет ещё меньше.
+/FILEALIGN:512 для больших файлов можно использовать, на маленькие не влияет.
+Дополнительная инфа о секциях - смотри в фале masm32\BIN\LINKERS\Лекция.pdf
+
+Пример строки линкера и кода. Наименьший размер ():
+;------------------------Строка линкера для RadAsm------------------------------------------
+LINK2.EXE:
+5,O,$B\LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:
+размер: 592 байта
+
+LINK1.EXE:
+5,O,$B\LINK1.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:
+размер: 672 байта
+
+LINK.EXE:
+5,O,$B\LINK.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:"$L" /OUT:"$5",3
+LINK2.EXE /FIXED /STUB:64stub.exe /MERGE:.rdata=.text /SUBSYSTEM:WINDOWS /ALIGN:16 /RELEASE /VERSION:4.0 /LIBPATH:
+размер: 672 байта
+
+

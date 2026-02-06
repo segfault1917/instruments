@@ -1,0 +1,11 @@
+Сборка необходимого софта для работы с Fasm и Masm32 от First Steps.
+Содержит среду разработки RadAsm 2.2.0.0, ряд шаблонов, дополнительных 
+функций и программ для создания и отладки Windows x64 и x32(x86) приложений.
+
+В сборку включены следуюющие программы.  
+Assemblers: fasm, masm32. 
+Development environment: RadAsm 2. 
+Debuger (x64, x32): xdbg. 
+Utils (x64, x86): ResourceHacker, apimonitor, Depends, Hiew.v8.10 [Gun-Ryo Repack], Window Scanner, Process Monitor, Registry Workshop, WinHex, Detect It Easy, PEBrowsePro, PETools, CFF Expioter, Winapioverride, Winspector, WinSpy, Spy++, calc, winhlp32 insaller for Win 8, 10.
+Дополнительная информация, описание, обсуждение форум можно найти по ссылкам: https://www.youtube.com/@firststepsforward,  http://assembler-code.com.
+(C) 2025 First Steps.

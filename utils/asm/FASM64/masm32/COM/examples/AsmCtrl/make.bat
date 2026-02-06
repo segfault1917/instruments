@@ -1,0 +1,1 @@
+\masm32\COM\BIN\bldocx.bat AsmCtrl

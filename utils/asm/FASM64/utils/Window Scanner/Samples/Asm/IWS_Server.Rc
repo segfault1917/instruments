@@ -1,0 +1,3 @@
+#define MAIN_ICON			100
+MAIN_ICON		ICON   DISCARDABLE IWS_Server.ico
+#include <Res\IWS_ServerDlg.rc>

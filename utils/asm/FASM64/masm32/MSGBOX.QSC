@@ -1,0 +1,1 @@
+text invoke MessageBox,hWnd,SADD("Message"),SADD("Title"),MB_OK{lf}

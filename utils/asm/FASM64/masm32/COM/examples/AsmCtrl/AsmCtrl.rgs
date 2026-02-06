@@ -1,0 +1,29 @@
+HKCR
+{
+    Asm_Ctrl = s 'ASM Simple Control Base'
+    {
+        CLSID = s '{AFFD6F83-9D30-11D4-A324-444553540000}'        
+    }
+    ASMxxx.Ctrl = s 'ASMxxx Simple Control Base'
+    {
+        CLSID = s '{AFFD6F83-9D30-11D4-A324-444553540000}'
+        CurVer = s 'ASM_Ctrl.1'
+    }
+    NoRemove CLSID
+    {
+        ForceRemove {AFFD6F83-9D30-11D4-A324-444553540000} = s 'ASM Simple Control Base'
+        {
+            InprocServer32 = s '%MODULE%'
+            {
+                val ThreadingModel = s 'Apartment'
+            }
+            TypeLib = s '{AFFD6F81-9D30-11D4-A324-444553540000}'
+            ToolboxBitmap32 = s '%MODULE%, 299'
+            Version = s '1.0'
+            ForceRemove 'Control'
+            ForceRemove 'Programmable'
+            ProgID = s 'ASM_Ctrl.1'
+            VersionIndependentProgID = s 'ASM_Ctrl'
+        }
+    }
+}

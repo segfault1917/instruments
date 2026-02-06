@@ -1,0 +1,11 @@
+text {comment} These are the two lines that are needed to{lf}
+text {comment} use the procedures in the FPU library{lf}
+text {lf}
+text {comment} include file{lf}
+text {comment} ~~~~~~~~~~~~{lf}
+text include \masm32\include\fpu.inc{lf}
+text {lf}
+text {lf}
+text {comment} library file{lf}
+text {comment} ~~~~~~~~~~~~{lf}
+text includelib \masm32\lib\fpu.lib{lf}

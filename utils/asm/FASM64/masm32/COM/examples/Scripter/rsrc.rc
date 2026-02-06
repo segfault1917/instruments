@@ -1,0 +1,6 @@
+// get standard resources
+#include <\masm32\COM\resource\CoLib.rc>
+
+
+// type libraries here, 
+IDD_TypeLib         TypeLib         ScriptText.tlb

@@ -1,0 +1,49 @@
+// get standard resources
+#include <\masm32\COM\resource\colib.rc>
+#include <\masm32\COM\include\resource.inc>
+
+#define  IDD_ABOUT          1000
+#define  IDC_OK             1001
+#define  IDC_STATIC1        1002
+#define  IDC_STATIC2        1003
+
+#define  IDB_ABOUT          2000
+#define  IDS_AsmCtrl        3000
+
+// IDD_ABOUT
+// IDC_OK
+// IDB_ABOUT
+// IDC_STATIC1
+// IDC_STATIC2
+    
+// type libraries here 
+IDD_TypeLib         TypeLib         AsmCtrl.tlb
+
+// the one and only registrar script
+IDD_RGS_SCRIPT      REGISTRY        AsmCtrl.rgs
+
+
+IDD_CONTROL_BITMAP  BITMAP          control.bmp
+
+IDB_ABOUT BITMAP MOVEABLE PURE LOADONCALL DISCARDABLE "ABOUT.BMP"
+
+
+IDD_ABOUT DIALOGEX MOVEABLE IMPURE LOADONCALL DISCARDABLE 10, 10, 185, 106
+STYLE DS_MODALFRAME | 0x0004 | WS_CAPTION | DS_CENTER
+CAPTION "About ASM Control"
+CLASS "ABOUTBOX"
+FONT 8, "MS Sans Serif", 700, 0 /*FALSE*/
+BEGIN
+    PUSHBUTTON      "OK", IDC_OK, 	114,80,43,16
+    CONTROL         IDB_ABOUT,IDC_STATIC1, "Static", SS_BITMAP | SS_SUNKEN,9,6,77,62
+    LTEXT           "        ASM Control\n\n- An OCX in 100% ASM", IDC_STATIC2, 102,24,75,34, SS_LEFT
+END
+
+// add additional resouses here starting at ID number 300
+
+
+
+STRINGTABLE MOVEABLE IMPURE LOADONCALL DISCARDABLE
+BEGIN
+      IDS_AsmCtrl,        "ASM Control"
+END

@@ -1,0 +1,17 @@
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;
+;                Class ID (CLSID) that don't support IDispatch parsing
+; (Some badly programed COM component just crash on IDispatch parsing, 
+; or does bad AddRef / Release count and release object instead of releasing the IDispatch interface
+;
+; Enter CLSID Black listed for IDispatch parsing. Put one CLSID per line like 
+;     {74A13FDD-9BCF-4229-9CAB-0079A5E17A25}
+;     {F0B4F6AD-5E09-4CB1-B763-EC390CBDE51D}
+;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Adobe Acrobat Sharepoint OpenDocuments Component Implementation IDispatch parsing crashs for interface ID IUnknown {00000000-0000-0000-C000-000000000046}
+;C:\Program Files (x86)\Common Files\Adobe\Acrobat\ActiveX\AcroPDFImpl.dll
+{74A13FDD-9BCF-4229-9CAB-0079A5E17A25}
+;C:\Program Files (x86)\Common Files\Adobe\Acrobat\ActiveX\AcroPDFImpl64.dll
+{F0B4F6AD-5E09-4CB1-B763-EC390CBDE51D}
